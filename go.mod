@@ -12,7 +12,7 @@ toolchain go1.26.8
 
 require (
 	github.com/golang/snappy v1.0.0
-	github.com/klauspost/compress v1.20.0
+	github.com/klauspost/compress v1.20.2
 	github.com/minio/minio-go/v7 v7.3.0
 	github.com/prometheus/client_golang v1.24.1
 	github.com/twmb/franz-go v1.22.0
